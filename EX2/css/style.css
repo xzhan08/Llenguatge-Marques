@@ -1,0 +1,97 @@
+/* 1. Estils generals */
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    margin: 0;
+    background-color: #f7f5ef;
+    color: #333;
+    line-height: 1.5;
+}
+
+h1, h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+/* 2. Capçalera i menú */
+header {
+    background-color: #14213d;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: #fff;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+
+/* 3. Banner inicial */
+.banner {
+    background: #14213d;
+    min-height: 300px;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.banner h1 {
+    color: #fff;
+}
+
+.banner p {
+    color: #fff;
+}
+
+.boto {
+    background-color: rgb(252, 163, 17);
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    padding: 10px 20px;
+    font-weight: bold;
+}
+
+
+/* 4. Targetes de la carta */
+main {
+    width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.targeta {
+    border: 2px solid #14213d;
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.targeta h2 {
+    color: #14213d;
+}
+
+.preu {
+    color: rgb(218, 132, 11);
+    font-weight: bold;
+}
+
+/* 5. Horari i peu de pàgina */
+.horari {
+    width: 600px;
+    margin: 20px auto;
+    background-color: rgba(252, 163, 17, 0.15);
+    border: 2px solid #fca311;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+}
+
+footer {
+    background-color: #14213d;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    
+}
