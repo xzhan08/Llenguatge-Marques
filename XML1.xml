@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<biblioteca nom="Biblioteca Institut TIC de Barcelona">
+    <llibre isbn="978-84-233-5033-4" disponible="true">
+        <titol>La plaça del Diamant</titol>
+        <autors>
+            <autor>Mercè Rodoreda</autor>
+        </autors>
+        <any>1962</any>
+        <genere>Novel·la</genere>
+        <preu moneda="EUR">12.50</preu>
+    </llibre>
+
+    <llibre isbn="978-84-662-1830-2" disponible="false">
+        <titol>Tirant lo Blanc</titol>
+        <autors>
+            <autor>Joanot Martorell</autor>
+            <autor>Martí Joan de Galba</autor>
+        </autors>
+        <any>1490</any>
+        <genere>Cavalleresca</genere>
+        <preu moneda="EUR">15.00</preu>
+    </llibre>
+
+    <llibre isbn="978-84-9759-123-4" disponible="true">
+        <titol>Mecanoscrit del segon origen</titol>
+        <autors>
+            <autor>Manuel de Pedrolo</autor>
+        </autors>
+        <any>1974</any>
+        <genere>Ciència-ficció</genere>
+        <preu moneda="EUR">10.90</preu>
+    </llibre>
+</biblioteca>
